@@ -277,7 +277,7 @@ export function drawEscaped(ctx, g, time) {
 
   titleText(ctx, 'ESCAPED!', W / 2, 130, 88, '#7ed957');
   bodyText(ctx, 'You made it to the wild!', W / 2, 200, 30, '#fff2d8');
-  bodyText(ctx, 'No oven, no knife, no farmer. Just open fields and corn.', W / 2, 244, 22, '#fff2d8');
+  bodyText(ctx, 'The farmer can keep the recipe. The wild is all yours now.', W / 2, 244, 22, '#fff2d8');
   bodyText(ctx, `Final score: ${Math.floor(g.score)}`, W / 2, 310, 30, '#ffdf8a');
   bodyText(ctx, `Distance: 1000 m  ·  Lives left: ${g.lives}`, W / 2, 350, 24, '#fff2d8');
   if (g.score >= g.best && g.score > 0) {
